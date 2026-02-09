@@ -1,0 +1,8 @@
+{
+    "name": "onebeam-sdk",
+    "version": "0.1.0",
+    "main": "client.ts",
+    "type": "module",
+    "dependencies": {}
+  }
+  
